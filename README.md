@@ -1,3 +1,2 @@
 Collaboration test
-aaa
-bbb
+
